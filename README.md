@@ -52,7 +52,7 @@ My main drive is bridging the gap between high-level logic and low-level hardwar
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![Assembly](https://img.shields.io/badge/Z80_Assembly-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
 
 **APIs & Frameworks**
-![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge) ![ImGui](https://img.shields.io/badge/ImGui-191970?style=for-the-badge) ![Godot](https://img.shields.io/badge/Godot_Engine-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
+![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge) ![ImGui](https://img.shields.io/badge/ImGui-191970?style=for-the-badge) ![Godot](https://img.shields.io/badge/Godot_Engine-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
 
 **Architecture & Systems**
 * `Entity-Component-Systems (ECS)`
