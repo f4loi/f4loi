@@ -1,53 +1,64 @@
-# Hi, I'm Manuel Alburquerque Lopez 👋 | Engine & Video Game Programmer
+# 👨‍💻 Manuel Alburquerque Lopez
+**Game Engine Programmer & Tools Developer**
 
-<p align="left">
-  <a href="https://linkedin.com/in/manuelalburquerquelopez"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:manuelalburquerquelopez@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<div align="left">
+  <a href="mailto:manuelalburquerquelopez@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/manuelalburquerquelopez"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</div>
 
-I am a **Multimedia Engineer and Video Game Programmer** specializing in custom engine development and low-level optimization. My engineering philosophy focuses on bridging the gap between high-level gameplay logic and low-level hardware constraints to build highly optimized systems.
+<br>
 
----
+### 💡 The Engineer's Mindset
+I am a software engineer driven by a strong curiosity for engine architecture. Instead of just using commercial tools, I enjoy taking a step back to learn how they actually work under the hood. For me, the best way to understand complex systems, like memory management or rendering, is simply to try building them from scratch.
 
-## 🚀 Featured Projects
-
-### 💣 [BommbaMia!](https://github.com/f4loi/BommbaMia)
-**Core Programmer & Scrum Master (C++23 / OpenGL)**
-*   Architected and implemented a high-performance **Entity-Component-System (ECS)** entirely from scratch, utilizing custom data structures (Slotmaps) for scalable and memory-optimized game logic.
-*   Developed a custom audio engine by fully integrating the **FMOD API** to handle dynamic audio events, spatial effects, and BGM.
-*   Programmed core gameplay mechanics for local multiplayer, including controller inputs, grid management, and bomb logic.
-*   Managed agile workflows as Scrum Master, facilitating sprint planning and removing blockers to ensure iterative delivery.
-
-### 🪖 [Soldier Assemble](https://github.com/f4loi/SoldierAssembleGB)
-**Low-Level Programmer (SM83 / Z80 Assembly)**
-*   Engineered the **scrolling and animation systems** in pure Z80 assembly for the original 1989 Nintendo Game Boy hardware.
-*   Optimized low-level memory and hardware constraints to ensure smooth sprite updates and background scrolling rendering.
-*   Developed as part of a 3-member team under strict technical limitations for the GBRetroDev 2024 game jam.
+My main drive is bridging the gap between high-level logic and low-level hardware constraints, creating robust architectures and developer tools that actually feel good to use.
 
 ---
 
-## 🛠️ Technical Stack
+### 🚀 Engineering Portfolio
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" /><br /><b>C++</b>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" /><br /><b>C#</b>
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.shields.io/badge/AS-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white" height="40" alt="AssemblyScript" /><br /><b>AssemblyScript</b>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=godot" height="40" alt="Godot" /><br /><b>Godot Engine</b>
-    </td>
-  </tr>
-</table>
+#### 🌍 [VoxelTerrainTool](https://github.com/f4loi/VoxelTerrainTool)
+> *A fully procedural 3D voxel engine and real-time sculpting editor.*
+* **Tech Stack:** `C++` `Raylib` `ImGui` `Custom ECS`
+* **The Challenge:** Building a terrain engine without suffocating the CPU/GPU.
+* **Key Achievements:** 
+  * Architected the core engine using a custom-built Entity-Component-System (ECS).
+  * Programmed a procedural generation system using Perlin noise to spawn diverse biomes.
+  * Developed an interactive **ImGui** toolset featuring 2D map raycasting for real-time 3D topological sculpting.
+  * Engineered a memory-safe state system (capped at 20 steps) to provide an "Undo" feature without RAM overflow, alongside frame-rate limiters for mesh rebuilding.
 
-*   **Low-Level & Hardware:** Z80 Assembly, AssemblyScript, memory management, low-level optimization.
-*   **Architectures & Systems:** Custom engine development, Entity-Component-Systems (ECS), FMOD integration.
+#### 💣 [BommbaMia!](https://github.com/f4loi/BommbaMia)
+> *A high-performance local multiplayer game built on a custom engine.*
+* **Tech Stack:** `C++23` `OpenGL` `FMOD API`
+* **The Challenge:** Designing scalable, cache-friendly game logic from zero.
+* **Key Achievements:**
+  * Designed and integrated a custom ECS architecture from scratch, relying on Slotmaps for highly optimized memory management.
+  * Built a custom audio engine wrapper around the **FMOD API** for dynamic spatial effects and event handling.
+  * Led the team's agile workflow as Scrum Master while programming the core bomb and grid mechanics.
+
+#### 🪖 [Soldier Assemble](https://github.com/f4loi/SoldierAssembleGB)
+> *A homebrew game developed for the original 1989 Nintendo Game Boy.*
+* **Tech Stack:** `Z80 Assembly (SM83)` `Retro Hardware`
+* **The Challenge:** Extreme hardware constraints and low-level memory limits.
+* **Key Achievements:**
+  * Wrote the game entirely in pure Z80 assembly language for the GBRetroDev JAM.
+  * Engineered low-level scrolling and animation systems, directly manipulating hardware registers to maintain smooth performance within strict retro limitations.
 
 ---
 
-*   🗣️ **Languages:** Spanish (Native) | English (Professional Working Proficiency).
+### ⚙️ The Developer Toolkit
+
+**Core Languages**
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![Assembly](https://img.shields.io/badge/Z80_Assembly-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
+
+**APIs & Frameworks**
+![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge) ![ImGui](https://img.shields.io/badge/ImGui-191970?style=for-the-badge) ![Godot](https://img.shields.io/badge/Godot_Engine-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
+
+**Architecture & Systems**
+* `Entity-Component-Systems (ECS)`
+* `Low-Level Optimization & Memory Management`
+* `Procedural Generation`
+* `Tools & Editor Programming`
+
+---
+*Based in Spain | Bilingual: Spanish (Native) & English*
